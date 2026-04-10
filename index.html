@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tool Atlas is an independent, JSON-powered web toolbox with real converter, formatter, media, document, and developer utilities.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="/index.html">
+  <meta name="theme-color" content="#0a1114">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tool Atlas">
+  <meta property="og:title" content="Tool Atlas — Real Web Tools, Built to Be Useful">
+  <meta property="og:description" content="Tool Atlas is an independent, JSON-powered web toolbox with real converter, formatter, media, document, and developer utilities.">
+  <meta property="og:image" content="data/resourses/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Tool Atlas — Real Web Tools, Built to Be Useful">
+  <meta name="twitter:description" content="Tool Atlas is an independent, JSON-powered web toolbox with real converter, formatter, media, document, and developer utilities.">
+  <meta name="twitter:image" content="data/resourses/logo.png">
+  <link rel="icon" href="data/resourses/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="data/resourses/logo.png" type="image/png" sizes="any">
+  <link rel="shortcut icon" href="data/resourses/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="data/resourses/logo.png">
+  <meta name="msapplication-TileImage" content="data/resourses/logo.png">
+  <title>Tool Atlas — Real Web Tools, Built to Be Useful</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="particles" aria-hidden="true"></div>
+
+  <header class="header" id="siteHeader">
+    <div class="container">
+      <div class="header-left">
+        <a href="index.html" class="logo" aria-label="Tool Atlas home">
+          <div class="logo-icon" aria-hidden="true">
+            <img src="data/resourses/logo.png" alt="">
+          </div>
+          <span>Tool Atlas</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="nav" id="mainNav">
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Image Tools <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Image Converters</h4>
+                <div class="dropdown-grid" id="nav-image-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Text Tools <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Text &amp; Encoding</h4>
+                <div class="dropdown-grid" id="nav-text-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Developer <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Code &amp; Development</h4>
+                <div class="dropdown-grid" id="nav-dev-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Units <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Measurement Converters</h4>
+                <div class="dropdown-grid" id="nav-unit-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Utilities <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Utility Tools</h4>
+                <div class="dropdown-grid" id="nav-utility-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Documents &amp; PDF <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Document, Office &amp; PDF Tools</h4>
+                <div class="dropdown-grid" id="nav-document-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Video Tools <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Video Processing</h4>
+                <div class="dropdown-grid" id="nav-video-tools"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-dropdown">
+            <button class="dropdown-toggle">Audio Tools <i class="fas fa-chevron-down"></i></button>
+            <div class="dropdown-menu mega-menu">
+              <div class="mega-menu-content">
+                <h4>Audio Processing</h4>
+                <div class="dropdown-grid" id="nav-audio-tools"></div>
+              </div>
+            </div>
+          </div>
+        </nav>
+
+      </div>
+
+      <div class="header-right">
+        <label class="nav-search" for="navToolSearch">
+          <span class="nav-search-icon" aria-hidden="true"><i class="fas fa-magnifying-glass"></i></span>
+          <span class="sr-only">Search tools</span>
+          <input id="navToolSearch" type="search" placeholder="Search every tool">
+          <div id="navSearchResults" class="nav-search-results hidden" aria-live="polite"></div>
+        </label>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">&#9790;</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">Independent build • JSON powered • Practical tools</div>
+        <h1>A real <span class="hero-highlight">toolbox</span> you can actually use right now for <span class="hero-rotate" aria-live="polite"><span>PDF</span><span>Docs</span><span>Audio</span><span>Video</span><span>Math</span><span>Developer</span></span></h1>
+        <p>
+          This project currently ships a JSON catalog across image, text, PDF, video, audio, developer, unit, utility, and document categories, plus standalone tool pages inside the tools folder.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#browser">Browse live catalog</a>
+          <a class="button ghost" href="#workflow">How this project works</a>
+        </div>
+
+        <ul class="hero-badges" aria-label="Platform highlights">
+          <li id="toolsBadgeItem">64 tools in JSON catalog</li>
+          <li id="categoriesBadgeItem">9 active data categories</li>
+          <li>100+ standalone tool pages</li>
+          <li id="operationsBadge">0 operations tracked globally</li>
+        </ul>
+      </div>
+
+      <div class="hero-panel">
+        <div class="glass-card accent-panel">
+          <span class="panel-label">What this represents</span>
+          <strong>Your own all-in-one utility project, organized for growth.</strong>
+          <p>
+            Categories, menus, and previews are data-driven, so you can keep adding tools without rebuilding the whole interface.
+          </p>
+        </div>
+
+        <div class="hero-stats">
+          <article>
+            <strong id="heroToolsCountValue">64</strong>
+            <span>tools</span>
+          </article>
+          <article>
+            <strong id="heroCategoryCountValue">9</strong>
+            <span>catalog categories</span>
+          </article>
+        </div>
+
+        <div class="hero-stats-wide">
+          <article>
+            <strong id="operationsCountValue">0</strong>
+            <span>operations run (all users)</span>
+          </article>
+        </div>
+
+        <div class="hero-preview-grid" id="heroPreviewGrid" aria-label="Category preview"></div>
+      </div>
+    </section>
+
+    <section class="value-strip" aria-label="Tool Atlas highlights">
+      <article class="value-item">
+        <span class="value-kicker">Real</span>
+        <h3>Based on current files</h3>
+        <p>Copy now reflects what exists in your JSON data and tools directory, not inflated promises.</p>
+      </article>
+      <article class="value-item">
+        <span class="value-kicker">Maintainable</span>
+        <h3>Config-first architecture</h3>
+        <p>Tool cards and previews are generated from metadata so future additions stay consistent.</p>
+      </article>
+      <article class="value-item">
+        <span class="value-kicker">Expandable</span>
+        <h3>Ready for your next batch</h3>
+        <p>Add tools to JSON or create standalone pages and keep the same navigation and design language.</p>
+      </article>
+    </section>
+
+    <section id="suggest" class="section suggest-section" aria-label="Suggest a new tool">
+      <div class="suggest-shell glass-card">
+        <div class="suggest-copy">
+          <div class="eyebrow">Build with the community</div>
+          <h2>Suggest a tool you want next</h2>
+          <p>
+            This works on a static website: suggestions are stored in your browser and can be exported as a JSON file for manual review.
+          </p>
+          <div class="suggest-meta" id="suggestMeta">No suggestions saved yet.</div>
+        </div>
+
+        <form id="toolSuggestForm" class="suggest-form" autocomplete="on">
+          <label>
+            Tool name
+            <input id="suggestToolName" name="toolName" type="text" placeholder="Example: PDF to Word" required>
+          </label>
+
+          <label class="select-field modern-select" id="suggestCategoryField">
+            Category
+            <div class="select-control">
+              <select id="suggestCategory" name="category" required class="select-native" tabindex="-1" aria-hidden="true">
+              <option value="">Select category</option>
+              <option>PDF &amp; Document</option>
+              <option>Image &amp; Graphics</option>
+              <option>Video &amp; Animation</option>
+              <option>Audio &amp; Voice</option>
+              <option>Text &amp; Writing</option>
+              <option>Developer Tools</option>
+              <option>SEO &amp; Domain</option>
+              <option>Finance</option>
+              <option>Math</option>
+              <option>Health &amp; Fitness</option>
+              <option>Random &amp; Misc</option>
+              <option>Other / Not sure</option>
+              </select>
+              <button type="button" class="select-trigger" id="suggestCategoryTrigger" aria-haspopup="listbox" aria-expanded="false">
+                <span id="suggestCategoryLabel">Select category</span>
+              </button>
+              <div class="select-panel hidden" id="suggestCategoryPanel" role="listbox" aria-label="Suggestion categories"></div>
+            </div>
+          </label>
+
+          <label>
+            What should it do?
+            <textarea id="suggestDescription" name="description" rows="3" placeholder="Short feature description" required></textarea>
+          </label>
+
+          <label>
+            Contact (optional)
+            <input id="suggestContact" name="contact" type="text" placeholder="Email or username">
+          </label>
+
+          <div class="suggest-actions">
+            <button class="button primary" type="submit">Save suggestion</button>
+            <button class="button ghost" type="button" id="emailSuggestionsBtn">Send by Email</button>
+            <button class="button ghost" type="button" id="downloadSuggestionsBtn">Download JSON file</button>
+          </div>
+          <div class="suggest-status">Support email: all.inn.one.support@gmail.com</div>
+          <div id="suggestStatus" class="suggest-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="suggest-recent glass-card">
+        <div class="panel-label">Recent suggestions</div>
+        <div id="suggestList" class="suggest-list"></div>
+      </div>
+    </section>
+
+    <section id="categories" class="section section-tight">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">Categories</div>
+          <h2>Categories mapped from your data files.</h2>
+        </div>
+        <p>
+          Each card represents a real category file, so this section stays aligned with your current tool inventory.
+        </p>
+      </div>
+
+      <div id="categoryGrid" class="category-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="browser" class="section browser-section">
+      <div class="section-heading browser-heading">
+        <div>
+          <div class="eyebrow">Working browser</div>
+          <h2>Search and open tools from live JSON</h2>
+        </div>
+        <p>
+          Load a category, filter by type, inspect config summaries, and open tools directly from this landing page.
+        </p>
+      </div>
+
+      <div class="browser-shell">
+        <aside class="browser-sidebar glass-card">
+          <div class="sidebar-section">
+            <span class="panel-label">Current catalog</span>
+            <strong id="categoryCountLabel">Loading categories...</strong>
+            <p id="categoryCountHint">The browser will populate once the JSON metadata has loaded.</p>
+          </div>
+
+          <div id="categoryList" class="category-list" aria-label="Category list"></div>
+        </aside>
+
+        <div class="browser-main glass-card">
+          <div class="browser-topbar">
+            <div>
+              <span class="panel-label">Loaded category</span>
+              <h3 id="activeCategoryTitle">Select a category</h3>
+              <p id="activeCategoryDescription">Tools will appear here once a category file is loaded.</p>
+            </div>
+
+          </div>
+
+          <div class="tool-toolbar">
+            <div id="toolChips" class="tool-chips" aria-label="Tool type filters"></div>
+            <div id="loadStatus" class="load-status">Waiting for selection</div>
+          </div>
+
+          <div id="toolGrid" class="tool-grid" aria-live="polite"></div>
+
+          <div class="load-more-row">
+            <button id="loadMoreBtn" class="button ghost" hidden>Load more tools</button>
+          </div>
+        </div>
+
+        <aside class="browser-preview glass-card" id="previewPanel">
+          <span class="panel-label">Tool preview</span>
+          <div id="previewPlaceholder" class="preview-placeholder">
+            Pick a tool to inspect its config-driven summary.
+          </div>
+          <div id="previewContent" class="preview-content hidden">
+            <h3 id="previewTitle"></h3>
+            <p id="previewDescription"></p>
+            <div class="tool-io-section">
+              <div class="tool-io-box">
+                <span class="io-label">Input</span>
+                <span id="previewInput" class="io-value"></span>
+              </div>
+              <div class="tool-io-box">
+                <span class="io-label">Output</span>
+                <span id="previewOutput" class="io-value"></span>
+              </div>
+            </div>
+            <a id="previewOpenButton" class="button primary" href="tools/tool.html">Open Tool</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="workflow" class="section workflow-section">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">How your system works</div>
+          <h2>Data files, shared UI, and reusable tool logic.</h2>
+        </div>
+        <p>
+          The architecture is simple: metadata in JSON, category loading on demand, and shared rendering patterns for each tool type.
+        </p>
+      </div>
+
+      <div class="workflow-grid">
+        <article class="workflow-card glass-card">
+          <strong>1. Read category metadata</strong>
+          <p>The home page loads category info first to keep initial load light and predictable.</p>
+        </article>
+        <article class="workflow-card glass-card">
+          <strong>2. Fetch only selected data</strong>
+          <p>When users select a category, only that JSON file is loaded into the browser.</p>
+        </article>
+        <article class="workflow-card glass-card">
+          <strong>3. Open a tool view</strong>
+          <p>The preview and modal use shared logic so tools stay coherent while still supporting different actions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="support" class="section cta-section">
+      <div class="cta-card glass-card">
+        <div>
+          <div class="eyebrow">Project status</div>
+          <h2>Already useful today, with room to keep expanding.</h2>
+          <p>
+            This version combines a live JSON browser and many standalone pages, giving you a solid base to keep shipping new tools.
+          </p>
+        </div>
+        <a class="button primary" href="#categories">View categories</a>
+      </div>
+    </section>
+
+    <section class="section bottom-showcase" aria-label="More from Tool Atlas">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow">More cool stuff</div>
+          <h2>Built for makers, devs, and daily utility work.</h2>
+        </div>
+        <p>
+          A stronger bottom section with practical links, stack highlights, and a clear next-build direction.
+        </p>
+      </div>
+
+      <div class="bottom-grid">
+        <article class="bottom-feature-card glass-card">
+          <span class="panel-label">Build stack</span>
+          <h3>Static-first tool architecture</h3>
+          <p>JSON metadata powers categories, cards, and previews while reusable engines keep each new tool easier to ship.</p>
+          <div class="bottom-chip-row">
+            <span class="meta-chip">HTML</span>
+            <span class="meta-chip">CSS</span>
+            <span class="meta-chip">Vanilla JS</span>
+            <span class="meta-chip">JSON data</span>
+          </div>
+        </article>
+
+        <article class="bottom-feature-card glass-card">
+          <span class="panel-label">Quick launch</span>
+          <h3>Open popular tools directly</h3>
+          <p>Jump straight into common utilities without navigating through every category first.</p>
+          <div class="bottom-link-grid">
+            <a class="mini-button" href="tools/json-formatter.html">JSON Formatter</a>
+            <a class="mini-button" href="tools/qr-generator.html">QR Generator</a>
+            <a class="mini-button" href="tools/password-generator.html">Password Generator</a>
+            <a class="mini-button" href="tools/pdf-merger.html">PDF Merger</a>
+          </div>
+        </article>
+
+        <article class="bottom-feature-card glass-card">
+          <span class="panel-label">Next upgrades</span>
+          <h3>Roadmap-ready foundation</h3>
+          <p>This layout is ready for more categories, richer previews, and deeper tool states as the catalog grows.</p>
+          <ul class="bottom-list">
+            <li>Category badges for new and updated tools</li>
+            <li>Saved recent tools and favorites panel</li>
+            <li>Advanced filters by input/output format</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="bottom-ribbon" aria-hidden="true">
+        <div class="bottom-ribbon-track">
+          <span>Image</span>
+          <span>Text</span>
+          <span>PDF</span>
+          <span>Video</span>
+          <span>Audio</span>
+          <span>Developer</span>
+          <span>Units</span>
+          <span>Utilities</span>
+          <span>Documents</span>
+          <span>Image</span>
+          <span>Text</span>
+          <span>PDF</span>
+          <span>Video</span>
+          <span>Audio</span>
+          <span>Developer</span>
+          <span>Units</span>
+          <span>Utilities</span>
+          <span>Documents</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="support" class="section support-section" aria-label="Support Tool Atlas">
+      <div class="support-card glass-card">
+        <div class="support-copy">
+          <div class="eyebrow">Community support</div>
+          <h2>Help fund the next <span class="support-highlight">$1200</span> milestone</h2>
+          <p>
+            Donations go directly toward self-hosting costs, domain and uptime stability, and shipping more practical tools faster.
+          </p>
+          <ul class="support-list" aria-label="What funding supports">
+            <li>Stable self-hosting and bandwidth</li>
+            <li>More converters, editors, and utility tools</li>
+            <li>Faster fixes, maintenance, and feature delivery</li>
+          </ul>
+        </div>
+
+        <div class="support-actions">
+          <div class="donation-goal" data-donation-goal="1200" data-donation-raised="0">
+            <div class="donation-bar" role="progressbar" aria-label="Donation progress" aria-valuemin="0" aria-valuemax="1200" aria-valuenow="0">
+              <span class="donation-fill"></span>
+            </div>
+            <div class="donation-goal-meta">
+              <span class="donation-raised-label">Raised <strong class="donation-raised-amount">$0</strong></span>
+              <span class="donation-target-label">Goal <strong>$1200</strong></span>
+            </div>
+          </div>
+
+          <div class="support-button-row">
+              <a class="button primary" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=wailsba477@gmail.com&amp;currency_code=USD&amp;item_name=Support" target="_blank" rel="noopener noreferrer">Support via PayPal</a>
+              <a class="button ghost" href="https://ko-fi.com/J3J21V3DR2" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
+          </div>
+            <p class="support-note">Every contribution helps keep this project online and growing.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tool Modal -->
+    <div id="toolModal" class="tool-modal hidden" role="dialog" aria-modal="true" aria-labelledby="toolModalTitle">
+      <div class="tool-modal-overlay"></div>
+      <div class="tool-modal-content">
+        <div class="tool-modal-header">
+          <h2 id="toolModalTitle">Tool</h2>
+          <button id="toolModalClose" class="tool-modal-close" aria-label="Close tool">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="tool-modal-body">
+          <a id="toolBackLink" class="back-link" href="#">← Tools</a>
+          <div id="toolModalContainer" class="tool-container"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Tool Atlas is an independent utility project built around real tools and real JSON metadata.</p>
+    <p>Designed to stay maintainable as you keep adding converters, editors, and generators.</p>
+
+    <div class="footer-trust-row" aria-label="Platform highlights">
+      <span class="footer-pill">Powered by Tool Atlas Core</span>
+      <span class="footer-pill">Client-side processing where supported</span>
+      <span class="footer-pill">Static-first deployment</span>
+      <span class="footer-pill">Open for partnerships</span>
+    </div>
+
+    <div class="footer-company-grid" aria-label="Company style footer links">
+      <section class="footer-col">
+        <h3>Product</h3>
+        <a href="#browser">Live catalog</a>
+        <a href="#workflow">How it works</a>
+        <a href="tools/tool.html">Tool engine demo</a>
+      </section>
+
+      <section class="footer-col">
+        <h3>Company</h3>
+        <a href="#top">About Tool Atlas</a>
+        <a href="tools/coming-soon-stub.html">Contact and support</a>
+        <a href="#support">Donate to support development</a>
+        <a href="tools/coming-soon-stub.html">Request a feature</a>
+      </section>
+
+      <section class="footer-col">
+        <h3>Legal</h3>
+        <a href="tools/coming-soon-stub.html">Privacy policy</a>
+        <a href="tools/coming-soon-stub.html">Terms of service</a>
+        <a href="tools/coming-soon-stub.html">Responsible disclosure</a>
+      </section>
+    </div>
+
+    <div class="footer-legal-line">
+      <span>© 2026 Tool Atlas</span>
+      <a href="#top">Back to top</a>
+      <a href="#categories">Categories</a>
+      <a href="#browser">Tool browser</a>
+    </div>
+  </footer>
+
+  <script src="js/ui-helpers.js"></script>
+  <script src="js/core/operation-counter.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="js/tool-engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

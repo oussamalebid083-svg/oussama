@@ -1,0 +1,137 @@
+{
+  "categoryId": "text",
+  "tools": [
+    {
+      "id": "case-converter",
+      "name": "Case Translator",
+      "description": "Convert content between uppercase, lowercase, title case, and slug formats.",
+      "type": "text",
+      "config": {
+        "operation": "uppercase",
+        "locale": "en-US",
+        "example": "The quick brown fox"
+      }
+    },
+    {
+      "id": "word-counter",
+      "name": "Word Counter",
+      "description": "Count words, characters, and short snippets for editorial work.",
+      "type": "text",
+      "config": {
+        "operation": "count",
+        "locale": "en-US",
+        "example": "Count every word in a draft"
+      }
+    },
+    {
+      "id": "text-to-speech",
+      "name": "Text to Speech",
+      "description": "Convert text to speech using browser-native TTS.",
+      "type": "text",
+      "config": {
+        "operation": "speak",
+        "locale": "en-US",
+        "example": "This text will be spoken in your browser."
+      }
+    },
+    {
+      "id": "text-reverser",
+      "name": "Text Reverser",
+      "description": "Reverse entire text strings or word order.",
+      "type": "text",
+      "config": {
+        "operation": "reverse",
+        "locale": "en-US",
+        "example": "Reverse this sentence"
+      }
+    },
+    {
+      "id": "remove-duplicates",
+      "name": "Remove Duplicates",
+      "description": "Remove duplicate lines from multiline text blocks.",
+      "type": "text",
+      "config": {
+        "operation": "dedupe-lines",
+        "locale": "en-US",
+        "example": "alpha\nalpha\nbeta"
+      }
+    },
+    {
+      "id": "sort-lines",
+      "name": "Sort Lines",
+      "description": "Sort lines alphabetically with optional reverse order.",
+      "type": "text",
+      "config": {
+        "operation": "sort-lines",
+        "locale": "en-US",
+        "example": "pear\napple\norange"
+      }
+    },
+    {
+      "id": "markdown-preview",
+      "name": "Markdown Preview",
+      "description": "Preview markdown text as rendered HTML.",
+      "type": "text",
+      "config": {
+        "operation": "render-markdown",
+        "locale": "en-US",
+        "example": "## Heading\n\n**Bold** and _italic_."
+      }
+    },
+    {
+      "id": "html-entities",
+      "name": "HTML Entities",
+      "description": "Encode or decode HTML entities in text.",
+      "type": "text",
+      "config": {
+        "operation": "html-entities",
+        "locale": "en-US",
+        "example": "&lt;div&gt;Hello&lt;/div&gt;"
+      }
+    },
+    {
+      "id": "lorem-generator",
+      "name": "Lorem Generator",
+      "description": "Generate lorem ipsum placeholder text.",
+      "type": "text",
+      "config": {
+        "operation": "lorem-generate",
+        "locale": "en-US",
+        "example": "Generate 3 paragraphs of lorem ipsum"
+      }
+    },
+    {
+      "id": "lorem-ipsum",
+      "name": "Lorem Ipsum",
+      "description": "Generate lorem ipsum placeholder text with customization.",
+      "type": "text",
+      "config": {
+        "operation": "lorem-ipsum",
+        "locale": "en-US",
+        "example": "Generate lorem ipsum text"
+      }
+    },
+    {
+      "id": "text-diff",
+      "name": "Text Diff",
+      "description": "Compare two text blocks and show differences.",
+      "type": "text",
+      "config": {
+        "operation": "diff",
+        "locale": "en-US",
+        "example": "Compare two versions of text"
+      }
+    },
+    {
+      "id": "xml-formatter",
+      "name": "XML Formatter",
+      "description": "Format and validate XML documents.",
+      "type": "text",
+      "config": {
+        "operation": "format-xml",
+        "locale": "en-US",
+        "example": "<root><child>value</child></root>"
+      }
+    }
+  ]
+}

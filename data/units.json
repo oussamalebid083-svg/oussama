@@ -1,0 +1,104 @@
+{
+  "categoryId": "units",
+  "tools": [
+    {
+      "id": "length-converter",
+      "name": "Length Converter",
+      "description": "Convert length units like meter, feet, inch, and centimeter.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["metric", "imperial"]
+      }
+    },
+    {
+      "id": "weight-converter",
+      "name": "Weight Converter",
+      "description": "Convert kilograms, pounds, ounces, and grams.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["mass"]
+      }
+    },
+    {
+      "id": "temperature-converter",
+      "name": "Temperature Converter",
+      "description": "Convert temperature values between Celsius, Fahrenheit, and Kelvin.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["temperature"]
+      }
+    },
+    {
+      "id": "area-converter",
+      "name": "Area Converter",
+      "description": "Convert square meter, square feet, acre, and hectare values.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["area"]
+      }
+    },
+    {
+      "id": "speed-converter",
+      "name": "Speed Converter",
+      "description": "Convert speed values between km/h, mph, and m/s.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["speed"]
+      }
+    },
+    {
+      "id": "data-size-converter",
+      "name": "Data Size Converter",
+      "description": "Convert bytes, KB, MB, GB, and TB values.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["data"]
+      }
+    },
+    {
+      "id": "energy-converter",
+      "name": "Energy Converter",
+      "description": "Convert energy units like joules, calories, and kilowatt-hours.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["energy"]
+      }
+    },
+    {
+      "id": "pressure-converter",
+      "name": "Pressure Converter",
+      "description": "Convert pressure units like pascals, bars, and atmospheres.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["pressure"]
+      }
+    },
+    {
+      "id": "volume-converter",
+      "name": "Volume Converter",
+      "description": "Convert volume units like liters, gallons, and cubic meters.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "units",
+        "families": ["volume"]
+      }
+    }
+  ]
+}

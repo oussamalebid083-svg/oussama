@@ -1,0 +1,41 @@
+{
+  "categoryId": "pdf",
+  "tools": [
+    {
+      "id": "pdf-merger",
+      "name": "PDF Merger",
+      "description": "Combine multiple PDF files into a single document order.",
+      "type": "pdf",
+      "config": {
+        "action": "merge",
+        "pages": "multiple files",
+        "mode": "batch",
+        "sample": "Append documents in a queue"
+      }
+    },
+    {
+      "id": "pdf-splitter",
+      "name": "PDF Splitter",
+      "description": "Split pages out of a PDF into separate downloadable files.",
+      "type": "pdf",
+      "config": {
+        "action": "split",
+        "pages": "selected ranges",
+        "mode": "range based",
+        "sample": "Extract pages 3-8"
+      }
+    },
+    {
+      "id": "pdf-compressor",
+      "name": "PDF Compressor",
+      "description": "Compress PDFs for smaller storage and faster sharing.",
+      "type": "pdf",
+      "config": {
+        "action": "compress",
+        "pages": "all pages",
+        "mode": "balanced",
+        "sample": "Reduce export size"
+      }
+    }
+  ]
+}

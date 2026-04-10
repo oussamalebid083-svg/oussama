@@ -1,0 +1,113 @@
+{
+  "categoryId": "video",
+  "tools": [
+    {
+      "id": "video-format-detect",
+      "name": "Video Format Detector",
+      "description": "Detect video format and properties.",
+      "type": "video",
+      "config": {
+        "action": "detect",
+        "format": "auto",
+        "device": "analysis",
+        "sample": "Format identification"
+      }
+    },
+    {
+      "id": "video-histogram",
+      "name": "Video Histogram",
+      "description": "Display color histogram of video frames.",
+      "type": "video",
+      "config": {
+        "action": "analyze",
+        "format": "rgb",
+        "device": "display",
+        "sample": "Color distribution"
+      }
+    },
+    {
+      "id": "video-metadata-viewer",
+      "name": "Video Metadata Viewer",
+      "description": "View metadata and properties of video files.",
+      "type": "video",
+      "config": {
+        "action": "metadata",
+        "format": "auto",
+        "device": "analysis",
+        "sample": "Video properties"
+      }
+    },
+    {
+      "id": "video-overlay-text",
+      "name": "Video Text Overlay",
+      "description": "Add text overlays to video clips.",
+      "type": "video",
+      "config": {
+        "action": "overlay",
+        "format": "text",
+        "device": "editor",
+        "sample": "Text annotations"
+      }
+    },
+    {
+      "id": "video-screenshot",
+      "name": "Video Screenshot",
+      "description": "Capture screenshots from video at specific times.",
+      "type": "video",
+      "config": {
+        "action": "capture",
+        "format": "jpeg",
+        "device": "frame",
+        "sample": "Frame capture"
+      }
+    },
+    {
+      "id": "video-subtitle-convert",
+      "name": "Video Subtitle Converter",
+      "description": "Convert subtitle formats for videos.",
+      "type": "video",
+      "config": {
+        "action": "convert",
+        "format": "srt",
+        "device": "subtitle",
+        "sample": "Format conversion"
+      }
+    },
+    {
+      "id": "video-thumbnail",
+      "name": "Video Thumbnail Generator",
+      "description": "Generate thumbnails from video files.",
+      "type": "video",
+      "config": {
+        "action": "generate",
+        "format": "jpeg",
+        "device": "thumbnail",
+        "sample": "Video thumbnails"
+      }
+    },
+    {
+      "id": "video-watermark-add",
+      "name": "Video Watermark Adder",
+      "description": "Add watermarks to video files.",
+      "type": "video",
+      "config": {
+        "action": "watermark",
+        "format": "overlay",
+        "device": "editor",
+        "sample": "Watermark addition"
+      }
+    },
+    {
+      "id": "subtitle-editor",
+      "name": "Subtitle Editor",
+      "description": "Edit and create subtitles for videos.",
+      "type": "video",
+      "config": {
+        "action": "edit",
+        "format": "srt",
+        "device": "editor",
+        "sample": "Subtitle editing"
+      }
+    }
+  ]
+}

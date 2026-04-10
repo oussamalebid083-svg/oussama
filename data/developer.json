@@ -1,0 +1,184 @@
+{
+  "categoryId": "developer",
+  "tools": [
+    {
+      "id": "json-formatter",
+      "name": "JSON Formatter",
+      "description": "Format, validate, and prettify JSON payloads.",
+      "type": "developer",
+      "config": {
+        "action": "format",
+        "language": "json",
+        "format": "pretty",
+        "sample": "Compact JSON into readable output"
+      }
+    },
+    {
+      "id": "hash-generator",
+      "name": "Hash Generator",
+      "description": "Generate checksums for strings and content samples.",
+      "type": "developer",
+      "config": {
+        "action": "hash",
+        "language": "crypto",
+        "format": "sha-256",
+        "sample": "Hash data for verification"
+      }
+    },
+    {
+      "id": "jwt-decoder",
+      "name": "JWT Decoder",
+      "description": "Inspect JWT headers and payloads without a backend.",
+      "type": "developer",
+      "config": {
+        "action": "decode",
+        "language": "token",
+        "format": "jwt",
+        "sample": "Split token into parts"
+      }
+    },
+    {
+      "id": "base64-encode",
+      "name": "Base64 Encoder",
+      "description": "Encode plain text into Base64 format.",
+      "type": "developer",
+      "config": {
+        "action": "encode",
+        "language": "text",
+        "format": "base64"
+      }
+    },
+    {
+      "id": "base64-decode",
+      "name": "Base64 Decoder",
+      "description": "Decode Base64 payloads into plain text.",
+      "type": "developer",
+      "config": {
+        "action": "decode",
+        "language": "text",
+        "format": "base64"
+      }
+    },
+    {
+      "id": "url-encode",
+      "name": "URL Encoder",
+      "description": "Encode strings so they are safe inside URLs.",
+      "type": "developer",
+      "config": {
+        "action": "encode",
+        "language": "uri",
+        "format": "percent-encoding"
+      }
+    },
+    {
+      "id": "url-decode",
+      "name": "URL Decoder",
+      "description": "Decode URL-encoded strings back to readable text.",
+      "type": "developer",
+      "config": {
+        "action": "decode",
+        "language": "uri",
+        "format": "percent-encoding"
+      }
+    },
+    {
+      "id": "json-minify",
+      "name": "JSON Minifier",
+      "description": "Minify JSON payloads to reduce transfer size.",
+      "type": "developer",
+      "config": {
+        "action": "minify",
+        "language": "json",
+        "format": "compact"
+      }
+    },
+    {
+      "id": "regex-tester",
+      "name": "Regex Tester",
+      "description": "Test regular expressions against sample text.",
+      "type": "developer",
+      "config": {
+        "action": "test",
+        "language": "regex",
+        "format": "match"
+      }
+    },
+    {
+      "id": "ascii-to-text",
+      "name": "ASCII to Text",
+      "description": "Convert ASCII code sequences into readable text output.",
+      "type": "developer",
+      "config": {
+        "action": "decode",
+        "language": "ascii",
+        "format": "text"
+      }
+    },
+    {
+      "id": "xor-rot13-hex",
+      "name": "XOR / ROT13 / Hex",
+      "description": "Encode and decode low-level values with XOR, ROT13, and Hex transformations.",
+      "type": "developer",
+      "config": {
+        "action": "transform",
+        "language": "encoding",
+        "format": "xor-rot13-hex"
+      }
+    },
+    {
+      "id": "css-minify",
+      "name": "CSS Minifier",
+      "description": "Minify CSS code to reduce file size.",
+      "type": "developer",
+      "config": {
+        "action": "minify",
+        "language": "css",
+        "format": "compact"
+      }
+    },
+    {
+      "id": "js-minify",
+      "name": "JavaScript Minifier",
+      "description": "Minify JavaScript code to reduce file size.",
+      "type": "developer",
+      "config": {
+        "action": "minify",
+        "language": "javascript",
+        "format": "compact"
+      }
+    },
+    {
+      "id": "json-to-csv",
+      "name": "JSON to CSV",
+      "description": "Convert JSON data to CSV format.",
+      "type": "developer",
+      "config": {
+        "action": "convert",
+        "language": "json",
+        "format": "csv"
+      }
+    },
+    {
+      "id": "json-to-pdf",
+      "name": "JSON to PDF",
+      "description": "Convert JSON data to PDF format.",
+      "type": "developer",
+      "config": {
+        "action": "convert",
+        "language": "json",
+        "format": "pdf"
+      }
+    },
+    {
+      "id": "html-to-pdf",
+      "name": "HTML to PDF",
+      "description": "Convert HTML content to PDF format.",
+      "type": "developer",
+      "config": {
+        "action": "convert",
+        "language": "html",
+        "format": "pdf"
+      }
+    }
+  ]
+}

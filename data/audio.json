@@ -1,0 +1,233 @@
+{
+  "categoryId": "audio",
+  "tools": [
+    {
+      "id": "audio-format-detect",
+      "name": "Audio Format Detector",
+      "description": "Detect the format and properties of audio files.",
+      "type": "audio",
+      "config": {
+        "action": "detect",
+        "format": "auto",
+        "device": "analysis",
+        "sample": "Identify audio format"
+      }
+    },
+    {
+      "id": "audio-loudness-detect",
+      "name": "Audio Loudness Detector",
+      "description": "Measure loudness levels in audio files.",
+      "type": "audio",
+      "config": {
+        "action": "analyze",
+        "format": "wav",
+        "device": "analysis",
+        "sample": "Loudness measurement"
+      }
+    },
+    {
+      "id": "audio-metadata",
+      "name": "Audio Metadata Viewer",
+      "description": "View metadata and tags in audio files.",
+      "type": "audio",
+      "config": {
+        "action": "metadata",
+        "format": "auto",
+        "device": "analysis",
+        "sample": "Extract audio metadata"
+      }
+    },
+    {
+      "id": "audio-peak-detect",
+      "name": "Audio Peak Detector",
+      "description": "Detect peak levels and clipping in audio.",
+      "type": "audio",
+      "config": {
+        "action": "analyze",
+        "format": "wav",
+        "device": "analysis",
+        "sample": "Peak level detection"
+      }
+    },
+    {
+      "id": "audio-pitch",
+      "name": "Audio Pitch Analyzer",
+      "description": "Analyze pitch and frequency content of audio.",
+      "type": "audio",
+      "config": {
+        "action": "analyze",
+        "format": "wav",
+        "device": "analysis",
+        "sample": "Pitch analysis"
+      }
+    },
+    {
+      "id": "audio-silence-detect",
+      "name": "Audio Silence Detector",
+      "description": "Detect silent sections in audio files.",
+      "type": "audio",
+      "config": {
+        "action": "detect",
+        "format": "wav",
+        "device": "analysis",
+        "sample": "Silence detection"
+      }
+    },
+    {
+      "id": "audio-spectrum",
+      "name": "Audio Spectrum Analyzer",
+      "description": "Display frequency spectrum of audio.",
+      "type": "audio",
+      "config": {
+        "action": "analyze",
+        "format": "wav",
+        "device": "display",
+        "sample": "Spectrum visualization"
+      }
+    },
+    {
+      "id": "audio-speed",
+      "name": "Audio Speed Changer",
+      "description": "Change playback speed of audio files.",
+      "type": "audio",
+      "config": {
+        "action": "modify",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Speed adjustment"
+      }
+    },
+    {
+      "id": "audio-visualizer",
+      "name": "Audio Visualizer",
+      "description": "Visualize audio waveforms and patterns.",
+      "type": "audio",
+      "config": {
+        "action": "visualize",
+        "format": "wav",
+        "device": "display",
+        "sample": "Audio visualization"
+      }
+    },
+    {
+      "id": "audio-waveform",
+      "name": "Audio Waveform Viewer",
+      "description": "Display detailed audio waveforms.",
+      "type": "audio",
+      "config": {
+        "action": "display",
+        "format": "wav",
+        "device": "display",
+        "sample": "Waveform display"
+      }
+    },
+    {
+      "id": "audio-converter",
+      "name": "Audio Converter",
+      "description": "Convert supported audio files into WAV output.",
+      "type": "audio",
+      "config": {
+        "action": "convert",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Audio conversion"
+      }
+    },
+    {
+      "id": "audio-trimmer",
+      "name": "Audio Trimmer",
+      "description": "Trim a selected range from an audio file and export it.",
+      "type": "audio",
+      "config": {
+        "action": "trim",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Audio trimming"
+      }
+    },
+    {
+      "id": "audio-joiner",
+      "name": "Audio Joiner",
+      "description": "Combine multiple audio files into one output track.",
+      "type": "audio",
+      "config": {
+        "action": "merge",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Audio merge"
+      }
+    },
+    {
+      "id": "volume-booster",
+      "name": "Volume Booster",
+      "description": "Boost audio level and export a louder version.",
+      "type": "audio",
+      "config": {
+        "action": "enhance",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Volume gain"
+      }
+    },
+    {
+      "id": "voice-recorder",
+      "name": "Voice Recorder",
+      "description": "Record voice from microphone and download the clip.",
+      "type": "audio",
+      "config": {
+        "action": "record",
+        "format": "webm",
+        "device": "microphone",
+        "sample": "Live recording"
+      }
+    },
+    {
+      "id": "speech-to-text",
+      "name": "Speech to Text",
+      "description": "Transcribe microphone speech directly in the browser.",
+      "type": "audio",
+      "config": {
+        "action": "transcribe",
+        "format": "text",
+        "device": "microphone",
+        "sample": "Speech transcription"
+      }
+    },
+    {
+      "id": "voice-cleaner",
+      "name": "Voice Cleaner",
+      "description": "Apply simple voice cleanup and export processed audio.",
+      "type": "audio",
+      "config": {
+        "action": "clean",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Voice cleanup"
+      }
+    },
+    {
+      "id": "audio-stems-splitter",
+      "name": "Audio Stems Splitter",
+      "description": "Generate rough vocal and instrumental stems from stereo audio.",
+      "type": "audio",
+      "config": {
+        "action": "separate",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Stem separation"
+      }
+    },
+    {
+      "id": "loudness-normalizer",
+      "name": "Loudness Normalizer",
+      "description": "Normalize loudness to a target level and export WAV.",
+      "type": "audio",
+      "config": {
+        "action": "normalize",
+        "format": "wav",
+        "device": "browser",
+        "sample": "Loudness normalize"
+      }
+    }
+  ]
+}

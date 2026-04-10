@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planned Tool - ConvertHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Space Grotesk', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background:
+                radial-gradient(circle at 20% 10%, rgba(13, 148, 136, 0.25), transparent 55%),
+                radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.2), transparent 45%),
+                linear-gradient(135deg, #042f2e 0%, #134e4a 45%, #0f766e 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.94);
+            border-radius: 20px;
+            padding: 60px 40px;
+            text-align: center;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .icon {
+            font-size: 80px;
+            margin-bottom: 30px;
+            color: #0f766e;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+
+        p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #f0fdfa;
+            border: 2px solid #14b8a6;
+            color: #115e59;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .tool-name {
+            display: inline-block;
+            margin: 0 0 22px;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: #ecfeff;
+            color: #0f766e;
+            border: 1px solid #99f6e4;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .back-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .back-button:hover {
+            background: linear-gradient(135deg, #0f766e 0%, #0d9488 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .features {
+            text-align: left;
+            background: #f0fdfa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 30px;
+            border-left: 4px solid #0f766e;
+        }
+
+        .features h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .features li {
+            color: #666;
+            margin-bottom: 8px;
+            font-size: 14px;
+            list-style: none;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #0f766e;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">
+            <i class="fas fa-tools"></i>
+        </div>
+
+        <h1>Tool Coming Soon</h1>
+
+        <div class="tool-name" id="toolNameBadge">Planned Tool</div>
+
+        <p>This tool is currently under development and will be available shortly.</p>
+
+        <div class="status">
+            <i class="fas fa-clock"></i> TODO - Planned Static Implementation
+        </div>
+
+        <div class="features">
+            <h3>Roadmap Status</h3>
+            <ul>
+                <li>Browser-first implementation</li>
+                <li>Static deployment compatibility</li>
+                <li>Privacy-first processing approach</li>
+                <li>Fast and minimal interface</li>
+                <li>Ready for future production upgrade</li>
+            </ul>
+        </div>
+
+        <button class="back-button" onclick="goBack()">
+            <i class="fas fa-arrow-left"></i> Back to Menu
+        </button>
+
+        <div class="footer">
+            <p>ConvertHub Roadmap Tool Stub</p>
+        </div>
+    </div>
+
+    <script>
+        function goBack() {
+            window.location.href = '../index.html#roadmap';
+        }
+
+        const params = new URLSearchParams(window.location.search);
+        const tool = params.get('tool');
+        if (tool) {
+            const readable = tool
+                .replace(/[-_]+/g, ' ')
+                .replace(/\b\w/g, (ch) => ch.toUpperCase());
+            const badge = document.getElementById('toolNameBadge');
+            if (badge) badge.textContent = readable;
+            document.title = readable + ' - Planned Tool | ConvertHub';
+        }
+
+        // Prevent any functional code from running
+        console.log('%c🚫 This tool is not functional', 'color: red; font-size: 16px; font-weight: bold');
+    </script>
+    <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script><script type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#72a4f2', 'J3J21V3DR2');kofiwidget2.draw();</script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pivoter PDF - ConvertHub</title>
+    <meta name="description" content="Pivotez les pages de votre PDF (90°, 180°, 270°)">
+    
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/icons/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png">
+    <link rel="manifest" href="../site.webmanifest">
+    <meta name="theme-color" content="#6366f1">
+    
+    <link rel="stylesheet" href="../assets/css/universal-tool.css">
+</head>
+<body>
+    <header class="universal-header">
+        <div class="header-content">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon">C</div>
+                <span>ConvertHub</span>
+            </a>
+            <nav class="header-nav">
+                <a href="../index.html" class="nav-link">Accueil</a>
+                <a href="../index.html#tools" class="nav-link">Tous les outils</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="tool-header">
+            <h1>Pivoter PDF</h1>
+            <p>Pivotez les pages de votre PDF de 90°, 180° ou 270°</p>
+        </div>
+
+        <div class="io-section">
+            <div class="content-box">
+                <div class="content-box-header">
+                    <span class="content-box-title">Télécharger PDF</span>
+                </div>
+                <div id="uploadZone"></div>
+            </div>
+
+            <div class="content-box" id="optionsBox" style="display:none;">
+                <div class="content-box-header">
+                    <span class="content-box-title">Options de rotation</span>
+                </div>
+                <div style="padding: 1rem;">
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Angle de rotation:</label>
+                        <select id="rotationAngle" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">
+                            <option value="90">90° (vers la droite)</option>
+                            <option value="180">180° (retourner)</option>
+                            <option value="270">270° (vers la gauche)</option>
+                        </select>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Appliquer à:</label>
+                        <select id="applyTo" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px;">
+                            <option value="all">Toutes les pages</option>
+                            <option value="odd">Pages impaires</option>
+                            <option value="even">Pages paires</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <button class="btn btn-primary" id="rotateBtn" onclick="rotatePDF()" style="display:none;">🔄 Pivoter PDF</button>
+            </div>
+
+            <div class="content-box">
+                <div class="content-box-header">
+                    <span class="content-box-title">Résultats</span>
+                </div>
+                <div id="output"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../assets/js/universal-tool.js"></script>
+    <script>
+
+let pdfFile = null;
+let totalPages = 0;
+
+UniversalUpload.init({
+    dropZoneId: 'uploadZone',
+    onFilesSelected: (files) => {
+        pdfFile = files[0];
+        if (pdfFile.type !== 'application/pdf') {
+            UniversalToast.error('Veuillez télécharger un fichier PDF');
+            return;
+        }
+        
+        loadPDFAndGetPageCount();
+    }
+});
+
+async function loadPDFAndGetPageCount() {
+    try {
+        await loadPDFJS();
+        const fileReader = new FileReader();
+        fileReader.onload = async function() {
+            const pdfData = new Uint8Array(fileReader.result);
+            const pdf = await pdfjsLib.getDocument(pdfData).promise;
+            totalPages = pdf.numPages;
+
+            const sizeMB = (pdfFile.size / 1024 / 1024).toFixed(2);
+            document.getElementById('uploadZone').innerHTML = `
+                <div style="text-align: center; padding: 2rem;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">📄</div>
+                    <div style="font-size: 1.125rem; font-weight: 600; color: #1f2937; margin-bottom: 0.5rem;">
+                        ${pdfFile.name}
+                    </div>
+                    <div style="font-size: 0.875rem; color: #6b7280;">
+                        Pages: ${totalPages} | Taille: ${sizeMB} MB
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('optionsBox').style.display = 'block';
+            document.getElementById('rotateBtn').style.display = 'block';
+            UniversalToast.success(`PDF chargé: ${totalPages} pages`);
+        };
+        fileReader.readAsArrayBuffer(pdfFile);
+    } catch (error) {
+        UniversalToast.error('Erreur: ' + error.message);
+    }
+}
+
+async function rotatePDF() {
+    if (!pdfFile) {
+        UniversalToast.error('Veuillez d\'abord télécharger un PDF');
+        return;
+    }
+
+    const output = document.getElementById('output');
+    output.innerHTML = '<div style="text-align: center; padding: 2rem;"><div class="spinner"></div><p>Rotation du PDF...</p></div>';
+
+    try {
+        const { PDFDocument } = await import('https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/+esm');
+        const fileReader = new FileReader();
+        
+        fileReader.onload = async function() {
+            try {
+                const angle = parseInt(document.getElementById('rotationAngle').value);
+                const applyTo = document.getElementById('applyTo').value;
+                const pdfBytes = fileReader.result;
+                const pdfDoc = await PDFDocument.load(pdfBytes);
+                const pages = pdfDoc.getPages();
+
+                let rotatedCount = 0;
+                pages.forEach((page, index) => {
+                    let shouldRotate = false;
+                    
+                    if (applyTo === 'all') {
+                        shouldRotate = true;
+                    } else if (applyTo === 'odd' && (index + 1) % 2 === 1) {
+                        shouldRotate = true;
+                    } else if (applyTo === 'even' && (index + 1) % 2 === 0) {
+                        shouldRotate = true;
+                    }
+
+                    if (shouldRotate) {
+                        const currentRotation = page.getRotation().angle || 0;
+                        page.setRotation({
+                            angle: (currentRotation + angle) % 360
+                        });
+                        rotatedCount++;
+                    }
+                });
+
+                const newPdfBytes = await pdfDoc.save();
+                const blob = new Blob([newPdfBytes], { type: 'application/pdf' });
+                const url = URL.createObjectURL(blob);
+                const sizeMB = (blob.size / 1024 / 1024).toFixed(2);
+
+                output.innerHTML = `
+                    <div style="text-align: center; padding: 2rem;">
+                        <div style="font-size: 2.5rem; margin-bottom: 1rem;">✅</div>
+                        <div style="font-size: 1rem; color: #1f2937; margin-bottom: 1.5rem;">
+                            <p><strong>Rotation réussie!</strong></p>
+                            <p>Pages pivotées: ${rotatedCount}</p>
+                            <p>Nouvelle taille: ${sizeMB} MB</p>
+                        </div>
+                        <a href="${url}" download="${pdfFile.name.replace('.pdf', '-pivoté.pdf')}" class="btn btn-primary">📥 Télécharger PDF</a>
+                    </div>
+                `;
+                UniversalToast.success('PDF pivoté avec succès!');
+            } catch (e) {
+                output.innerHTML = `<div style="color: #dc2626; padding: 1rem;">Erreur: ${e.message}</div>`;
+                UniversalToast.error('Erreur: ' + e.message);
+            }
+        };
+        fileReader.readAsArrayBuffer(pdfFile);
+    } catch (error) {
+        output.innerHTML = `<div style="color: #dc2626; padding: 1rem;">Erreur: ${error.message}</div>`;
+        UniversalToast.error('Erreur: ' + error.message);
+    }
+}
+
+async function loadPDFJS() {
+    return new Promise((resolve, reject) => {
+        if (window.pdfjsLib) {
+            resolve();
+            return;
+        }
+        const script = document.createElement('script');
+        script.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';
+        script.onload = resolve;
+        script.onerror = reject;
+        document.head.appendChild(script);
+    });
+}
+
+    </script>
+</body>
+</html>

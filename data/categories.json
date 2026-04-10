@@ -1,0 +1,87 @@
+{
+  "siteName": "Tool Atlas",
+  "description": "Static JSON tool hub with lazy-loaded categories.",
+  "categories": [
+    {
+      "id": "image",
+      "name": "Image Tools",
+      "description": "Compress, convert, resize, and optimize visual assets in the browser.",
+      "icon": "🖼️",
+      "file": "data/image.json",
+      "count": 13,
+      "featured": true
+    },
+    {
+      "id": "text",
+      "name": "Text Tools",
+      "description": "Format, transform, clean, and inspect text with reusable transforms.",
+      "icon": "Aa",
+      "file": "data/text.json",
+      "count": 12,
+      "featured": true
+    },
+    {
+      "id": "pdf",
+      "name": "PDF Tools",
+      "description": "Merge, split, reorganize, and annotate document workflows on demand.",
+      "icon": "PDF",
+      "file": "data/pdf.json",
+      "count": 3,
+      "featured": true
+    },
+    {
+      "id": "video",
+      "name": "Video Tools",
+      "description": "Trim, compress, preview, and package video workflows with the same engine.",
+      "icon": "▶",
+      "file": "data/video.json",
+      "count": 9,
+      "featured": false
+    },
+    {
+      "id": "audio",
+      "name": "Audio Tools",
+      "description": "Normalize, trim, convert, and inspect sound files without a backend.",
+      "icon": "♪",
+      "file": "data/audio.json",
+      "count": 19,
+      "featured": false
+    },
+    {
+      "id": "developer",
+      "name": "Developer Tools",
+      "description": "JSON, hashes, tokens, encoders, and other utility workflows for builders.",
+      "icon": "{ }",
+      "file": "data/developer.json",
+      "count": 16,
+      "featured": true
+    },
+    {
+      "id": "units",
+      "name": "Unit Converters",
+      "description": "Convert length, weight, speed, area, temperature, and data units.",
+      "icon": "↔",
+      "file": "data/units.json",
+      "count": 9,
+      "featured": false
+    },
+    {
+      "id": "utilities",
+      "name": "Utility Tools",
+      "description": "Generate QR codes, passwords, random values, and useful utility outputs.",
+      "icon": "⚙",
+      "file": "data/utilities.json",
+      "count": 28,
+      "featured": false
+    },
+    {
+      "id": "documents",
+      "name": "Document Tools",
+      "description": "Merge, split, compress, and convert document formats in the browser.",
+      "icon": "📄",
+      "file": "data/documents.json",
+      "count": 15,
+      "featured": false
+    }
+  ]
+}

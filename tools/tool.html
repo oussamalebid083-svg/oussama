@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta id="metaDescription" name="description" content="Tool Atlas is an independent, JSON-powered web toolbox with real converter, formatter, media, document, and developer utilities.">
+  <meta id="metaKeywords" name="keywords" content="tool atlas, online tools, free tools, converters, generators">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link id="metaCanonical" rel="canonical" href="/tools/tool.html">
+  <meta name="theme-color" content="#0a1114">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tool Atlas">
+  <meta id="metaOgTitle" property="og:title" content="Tool Atlas — Tool Shell">
+  <meta id="metaOgDescription" property="og:description" content="Tool Atlas is an independent, JSON-powered web toolbox with real converter, formatter, media, document, and developer utilities.">
+  <meta property="og:image" content="../data/resourses/logo.png">
+  <meta name="twitter:card" content="summary">
+  <meta id="metaTwitterTitle" name="twitter:title" content="Tool Atlas — Tool Shell">
+  <meta id="metaTwitterDescription" name="twitter:description" content="Tool Atlas is an independent, JSON-powered web toolbox with real converter, formatter, media, document, and developer utilities.">
+  <meta name="twitter:image" content="../data/resourses/logo.png">
+  <link rel="icon" href="../data/resourses/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../data/resourses/logo.png" type="image/png" sizes="any">
+  <link rel="shortcut icon" href="../data/resourses/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="../data/resourses/logo.png">
+  <meta name="msapplication-TileImage" content="../data/resourses/logo.png">
+  <title>Tool Atlas — Tool Shell</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="tool.css">
+</head>
+<body>
+  <main class="tool-shell">
+    <a class="back-link" href="../index.html">← Back to Home</a>
+
+    <section class="tool-card">
+      <p class="eyebrow" id="toolCategory">Loading category...</p>
+      <h1 id="toolName">Loading tool...</h1>
+      <p id="toolDescription">Please wait while the tool data is fetched from JSON.</p>
+      <div class="tool-io-section">
+        <div class="tool-io-box">
+          <span class="io-label">Input</span>
+          <span id="toolInput" class="io-value"></span>
+        </div>
+        <div class="tool-io-box">
+          <span class="io-label">Output</span>
+          <span id="toolOutput" class="io-value"></span>
+        </div>
+      </div>
+      <div id="fileInputHost"></div>
+      <section id="toolWorkspace" class="tool-workspace"></section>
+      <section id="similarTools" class="similar-tools-section hidden"></section>
+    </section>
+
+    <section class="tool-support-card glass-card" aria-label="Support Tool Atlas">
+      <div class="support-copy">
+        <div class="eyebrow">Keep this project alive</div>
+        <h2>Support the <span class="support-highlight">$1200</span> growth goal</h2>
+        <p>
+          Your support helps cover self-hosting, ongoing maintenance, and delivery of more useful tools across the platform.
+        </p>
+      </div>
+      <div class="support-actions">
+        <div class="donation-goal" data-donation-goal="1200" data-donation-raised="0">
+          <div class="donation-bar" role="progressbar" aria-label="Donation progress" aria-valuemin="0" aria-valuemax="1200" aria-valuenow="0">
+            <span class="donation-fill"></span>
+          </div>
+          <div class="donation-goal-meta">
+            <span class="donation-raised-label">Raised <strong class="donation-raised-amount">$0</strong></span>
+            <span class="donation-target-label">Goal <strong>$1200</strong></span>
+          </div>
+        </div>
+
+        <div class="support-button-row">
+          <a class="button primary" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=wailsba477@gmail.com&amp;currency_code=USD&amp;item_name=Support" target="_blank" rel="noopener noreferrer">Support via PayPal</a>
+          <a class="button ghost" href="https://ko-fi.com/J3J21V3DR2" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/ui-helpers.js"></script>
+  <script src="../js/core/operation-counter.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+  <script src="tool-engine.js"></script>
+  <script src="tool.js"></script>
+</body>
+</html>

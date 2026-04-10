@@ -1,0 +1,185 @@
+{
+  "categoryId": "documents",
+  "tools": [
+    {
+      "id": "word-to-pdf",
+      "name": "Word to PDF",
+      "description": "Convert DOCX files into PDF outputs.",
+      "type": "pdf",
+      "config": {
+        "action": "convert",
+        "mode": "docx-to-pdf",
+        "fileInput": true,
+        "accept": [".doc", ".docx"]
+      }
+    },
+    {
+      "id": "excel-to-pdf",
+      "name": "Excel to PDF",
+      "description": "Convert spreadsheet files into PDF documents.",
+      "type": "pdf",
+      "config": {
+        "action": "convert",
+        "mode": "xlsx-to-pdf",
+        "fileInput": true,
+        "accept": [".xls", ".xlsx"]
+      }
+    },
+    {
+      "id": "powerpoint-to-pdf",
+      "name": "PowerPoint to PDF",
+      "description": "Convert slide decks to PDF for easy sharing.",
+      "type": "pdf",
+      "config": {
+        "action": "convert",
+        "mode": "pptx-to-pdf",
+        "fileInput": true,
+        "accept": [".ppt", ".pptx"]
+      }
+    },
+    {
+      "id": "csv-to-json",
+      "name": "CSV to JSON",
+      "description": "Convert CSV files to JSON format.",
+      "type": "document",
+      "config": {
+        "action": "convert",
+        "mode": "csv-to-json",
+        "fileInput": true,
+        "accept": [".csv"]
+      }
+    },
+    {
+      "id": "csv-to-pdf",
+      "name": "CSV to PDF",
+      "description": "Convert CSV files to PDF format.",
+      "type": "document",
+      "config": {
+        "action": "convert",
+        "mode": "csv-to-pdf",
+        "fileInput": true,
+        "accept": [".csv"]
+      }
+    },
+    {
+      "id": "excel-to-csv",
+      "name": "Excel to CSV",
+      "description": "Convert Excel files to CSV format.",
+      "type": "document",
+      "config": {
+        "action": "convert",
+        "mode": "xlsx-to-csv",
+        "fileInput": true,
+        "accept": [".xls", ".xlsx"]
+      }
+    },
+    {
+      "id": "pdf-crop",
+      "name": "PDF Crop",
+      "description": "Crop PDF pages to remove unwanted margins.",
+      "type": "pdf",
+      "config": {
+        "action": "crop",
+        "mode": "margins",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-delete-pages",
+      "name": "PDF Delete Pages",
+      "description": "Remove specific pages from PDF documents.",
+      "type": "pdf",
+      "config": {
+        "action": "delete",
+        "mode": "pages",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-extract-images",
+      "name": "PDF Extract Images",
+      "description": "Extract images from PDF files.",
+      "type": "pdf",
+      "config": {
+        "action": "extract",
+        "mode": "images",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-page-numbers",
+      "name": "PDF Page Numbers",
+      "description": "Add page numbers to PDF documents.",
+      "type": "pdf",
+      "config": {
+        "action": "number",
+        "mode": "pages",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-password",
+      "name": "PDF Password",
+      "description": "Add or remove password protection from PDF files.",
+      "type": "pdf",
+      "config": {
+        "action": "protect",
+        "mode": "password",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-rearrange",
+      "name": "PDF Rearrange",
+      "description": "Reorder pages within PDF documents.",
+      "type": "pdf",
+      "config": {
+        "action": "rearrange",
+        "mode": "pages",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-rotate",
+      "name": "PDF Rotate",
+      "description": "Rotate pages in PDF documents.",
+      "type": "pdf",
+      "config": {
+        "action": "rotate",
+        "mode": "pages",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-to-jpg",
+      "name": "PDF to JPG",
+      "description": "Convert PDF pages to JPG images.",
+      "type": "pdf",
+      "config": {
+        "action": "convert",
+        "mode": "pdf-to-jpg",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    },
+    {
+      "id": "pdf-watermark",
+      "name": "PDF Watermark",
+      "description": "Add watermarks to PDF documents.",
+      "type": "pdf",
+      "config": {
+        "action": "watermark",
+        "mode": "text",
+        "fileInput": true,
+        "accept": [".pdf"]
+      }
+    }
+  ]
+}

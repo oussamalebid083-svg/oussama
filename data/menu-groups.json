@@ -1,0 +1,52 @@
+{
+  "groups": [
+    {
+      "id": "image-tools",
+      "title": "Image Converters",
+      "containerId": "nav-image-tools",
+      "file": "data/image.json"
+    },
+    {
+      "id": "text-tools",
+      "title": "Text & Encoding",
+      "containerId": "nav-text-tools",
+      "file": "data/text.json"
+    },
+    {
+      "id": "developer-tools",
+      "title": "Code & Development",
+      "containerId": "nav-dev-tools",
+      "file": "data/developer.json"
+    },
+    {
+      "id": "unit-tools",
+      "title": "Measurement Converters",
+      "containerId": "nav-unit-tools",
+      "file": "data/units.json"
+    },
+    {
+      "id": "utility-tools",
+      "title": "Utility Tools",
+      "containerId": "nav-utility-tools",
+      "file": "data/utilities.json"
+    },
+    {
+      "id": "document-tools",
+      "title": "Document, Office & PDF Tools",
+      "containerId": "nav-document-tools",
+      "file": "data/documents.json"
+    },
+    {
+      "id": "video-tools",
+      "title": "Video Tools",
+      "containerId": "nav-video-tools",
+      "file": "data/video.json"
+    },
+    {
+      "id": "audio-tools",
+      "title": "Audio Tools",
+      "containerId": "nav-audio-tools",
+      "file": "data/audio.json"
+    }
+  ]
+}

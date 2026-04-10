@@ -1,0 +1,324 @@
+{
+  "categoryId": "utilities",
+  "tools": [
+    {
+      "id": "qr-generator",
+      "name": "QR Code Generator",
+      "description": "Create QR codes from text or URLs in the browser.",
+      "type": "utility",
+      "config": {
+        "action": "generate",
+        "mode": "qr",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "password-generator",
+      "name": "Password Generator",
+      "description": "Generate secure random passwords with policy controls.",
+      "type": "utility",
+      "config": {
+        "action": "generate",
+        "mode": "password",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "random-number",
+      "name": "Random Number Generator",
+      "description": "Generate random numbers within custom ranges.",
+      "type": "utility",
+      "config": {
+        "action": "generate",
+        "mode": "random",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "spinning-wheel",
+      "name": "Spinning Wheel Picker",
+      "description": "Add names or options, spin the wheel, and randomly choose a winner.",
+      "type": "utility",
+      "config": {
+        "action": "randomize",
+        "mode": "wheel",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "gradient-generator",
+      "name": "CSS Gradient Generator",
+      "description": "Build linear and radial gradients and copy CSS output.",
+      "type": "developer",
+      "config": {
+        "action": "generate",
+        "mode": "css-gradient",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "timezone-converter",
+      "name": "Timezone Converter",
+      "description": "Convert date/time values between global time zones.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "timezone",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "percentage-calculator",
+      "name": "Percentage Calculator",
+      "description": "Calculate percentages, increases, and decreases quickly.",
+      "type": "utility",
+      "config": {
+        "action": "calculate",
+        "mode": "percentage",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "coin-flipper",
+      "name": "Coin Flipper",
+      "description": "Flip a virtual coin and simulate a 50/50 random outcome.",
+      "type": "utility",
+      "config": {
+        "action": "randomize",
+        "mode": "coin",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "dice-roller",
+      "name": "Dice Roller",
+      "description": "Roll one or multiple dice with configurable sides.",
+      "type": "utility",
+      "config": {
+        "action": "randomize",
+        "mode": "dice",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "binary-to-decimal",
+      "name": "Binary to Decimal",
+      "description": "Convert binary numbers to decimal and decimal to binary.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "base-convert",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "age-calculator",
+      "name": "Age Calculator",
+      "description": "Calculate age from birth date to current date.",
+      "type": "utility",
+      "config": {
+        "action": "calculate",
+        "mode": "age",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "bmi-calculator",
+      "name": "BMI Calculator",
+      "description": "Calculate Body Mass Index from height and weight.",
+      "type": "utility",
+      "config": {
+        "action": "calculate",
+        "mode": "bmi",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "color-converter",
+      "name": "Color Converter",
+      "description": "Convert between different color formats (HEX, RGB, HSL, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "color",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "color-picker",
+      "name": "Color Picker",
+      "description": "Pick colors from palette or image and get color codes.",
+      "type": "utility",
+      "config": {
+        "action": "pick",
+        "mode": "color",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "countdown-timer",
+      "name": "Countdown Timer",
+      "description": "Set a countdown timer with customizable duration.",
+      "type": "utility",
+      "config": {
+        "action": "countdown",
+        "mode": "timer",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "stopwatch",
+      "name": "Stopwatch",
+      "description": "Digital stopwatch with start, stop, and reset functionality.",
+      "type": "utility",
+      "config": {
+        "action": "time",
+        "mode": "stopwatch",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "time-converter",
+      "name": "Time Converter",
+      "description": "Convert between different time units and formats.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "time",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "unix-timestamp",
+      "name": "Unix Timestamp",
+      "description": "Convert between Unix timestamps and human-readable dates.",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "timestamp",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "uuid-generator",
+      "name": "UUID Generator",
+      "description": "Generate universally unique identifiers (UUIDs).",
+      "type": "utility",
+      "config": {
+        "action": "generate",
+        "mode": "uuid",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "word-counter-doc",
+      "name": "Word Counter (Document)",
+      "description": "Count words, characters, and lines in document text.",
+      "type": "utility",
+      "config": {
+        "action": "count",
+        "mode": "document-words",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "area-converter",
+      "name": "Area Converter",
+      "description": "Convert between different area units (square meters, feet, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "area",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "data-size-converter",
+      "name": "Data Size Converter",
+      "description": "Convert between data size units (bytes, KB, MB, GB, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "data-size",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "energy-converter",
+      "name": "Energy Converter",
+      "description": "Convert between different energy units (joules, calories, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "energy",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "length-converter",
+      "name": "Length Converter",
+      "description": "Convert between different length units (meters, feet, inches, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "length",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "pressure-converter",
+      "name": "Pressure Converter",
+      "description": "Convert between different pressure units (pascals, bars, psi, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "pressure",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "speed-converter",
+      "name": "Speed Converter",
+      "description": "Convert between different speed units (m/s, km/h, mph, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "speed",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "temperature-converter",
+      "name": "Temperature Converter",
+      "description": "Convert between temperature scales (Celsius, Fahrenheit, Kelvin).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "temperature",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "volume-converter",
+      "name": "Volume Converter",
+      "description": "Convert between different volume units (liters, gallons, cubic meters, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "volume",
+        "fileInput": false
+      }
+    },
+    {
+      "id": "weight-converter",
+      "name": "Weight Converter",
+      "description": "Convert between different weight units (kg, lbs, grams, etc.).",
+      "type": "utility",
+      "config": {
+        "action": "convert",
+        "mode": "weight",
+        "fileInput": false
+      }
+    }
+  ]
+}

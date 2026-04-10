@@ -1,0 +1,186 @@
+{
+  "categoryId": "image",
+  "tools": [
+    {
+      "id": "image-resize",
+      "name": "Image Resizer",
+      "description": "Resize images to common presets while preserving aspect ratio.",
+      "type": "image",
+      "config": {
+        "action": "resize",
+        "inputs": ["png", "jpg", "webp"],
+        "outputs": ["png", "jpg", "webp"],
+        "mode": "client-side",
+        "sample": "1280 x 720 preset"
+      }
+    },
+    {
+      "id": "jpg-to-png",
+      "name": "JPG to PNG",
+      "description": "Convert JPG images to PNG format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["jpg", "jpeg"],
+        "outputs": ["png"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".jpg", ".jpeg"]
+      }
+    },
+    {
+      "id": "png-to-jpg",
+      "name": "PNG to JPG",
+      "description": "Convert PNG images to JPG format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["png"],
+        "outputs": ["jpg"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".png"]
+      }
+    },
+    {
+      "id": "webp-to-jpg",
+      "name": "WEBP to JPG",
+      "description": "Convert WEBP images to JPG format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["webp"],
+        "outputs": ["jpg"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".webp"]
+      }
+    },
+    {
+      "id": "image-crop",
+      "name": "Image Cropper",
+      "description": "Crop images to desired size and export.",
+      "type": "image",
+      "config": {
+        "action": "crop",
+        "inputs": ["png", "jpg", "webp"],
+        "outputs": ["png", "jpg"],
+        "mode": "interactive",
+        "fileInput": true,
+        "accept": [".png", ".jpg", ".jpeg", ".webp"]
+      }
+    },
+    {
+      "id": "image-rotate",
+      "name": "Image Rotator",
+      "description": "Rotate image files by common angles.",
+      "type": "image",
+      "config": {
+        "action": "rotate",
+        "inputs": ["png", "jpg", "webp"],
+        "outputs": ["png", "jpg", "webp"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".png", ".jpg", ".jpeg", ".webp"]
+      }
+    },
+    {
+      "id": "image-compress",
+      "name": "Image Compressor",
+      "description": "Compress images to reduce file size while maintaining quality.",
+      "type": "image",
+      "config": {
+        "action": "compress",
+        "inputs": ["png", "jpg", "webp"],
+        "outputs": ["png", "jpg", "webp"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".png", ".jpg", ".jpeg", ".webp"]
+      }
+    },
+    {
+      "id": "image-flip",
+      "name": "Image Flipper",
+      "description": "Flip images horizontally or vertically.",
+      "type": "image",
+      "config": {
+        "action": "flip",
+        "inputs": ["png", "jpg", "webp"],
+        "outputs": ["png", "jpg", "webp"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".png", ".jpg", ".jpeg", ".webp"]
+      }
+    },
+    {
+      "id": "heic-to-jpg",
+      "name": "HEIC to JPG",
+      "description": "Convert HEIC images to JPG format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["heic"],
+        "outputs": ["jpg"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".heic"]
+      }
+    },
+    {
+      "id": "jpg-to-webp",
+      "name": "JPG to WebP",
+      "description": "Convert JPG images to WebP format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["jpg", "jpeg"],
+        "outputs": ["webp"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".jpg", ".jpeg"]
+      }
+    },
+    {
+      "id": "png-to-webp",
+      "name": "PNG to WebP",
+      "description": "Convert PNG images to WebP format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["png"],
+        "outputs": ["webp"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".png"]
+      }
+    },
+    {
+      "id": "webp-to-png",
+      "name": "WebP to PNG",
+      "description": "Convert WebP images to PNG format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["webp"],
+        "outputs": ["png"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".webp"]
+      }
+    },
+    {
+      "id": "image-to-pdf",
+      "name": "Image to PDF",
+      "description": "Convert images to PDF format.",
+      "type": "image",
+      "config": {
+        "action": "convert",
+        "inputs": ["png", "jpg", "webp"],
+        "outputs": ["pdf"],
+        "mode": "browser",
+        "fileInput": true,
+        "accept": [".png", ".jpg", ".jpeg", ".webp"]
+      }
+    }
+  ]
+}
