@@ -1,643 +1,643 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://example.com/index.html</loc>
+    <loc>https://allinnone.cfd/index.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/age-calculator.html</loc>
+    <loc>https://allinnone.cfd/tools/age-calculator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/area-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/area-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/ascii-to-text.html</loc>
+    <loc>https://allinnone.cfd/tools/ascii-to-text.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-format-detect.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-format-detect.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-loudness-detect.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-loudness-detect.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-metadata.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-metadata.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-peak-detect.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-peak-detect.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-pitch.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-pitch.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-silence-detect.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-silence-detect.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-spectrum.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-spectrum.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-speed.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-speed.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-visualizer.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-visualizer.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/audio-waveform.html</loc>
+    <loc>https://allinnone.cfd/tools/audio-waveform.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/base64-decode.html</loc>
+    <loc>https://allinnone.cfd/tools/base64-decode.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/base64-encode.html</loc>
+    <loc>https://allinnone.cfd/tools/base64-encode.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/binary-to-decimal.html</loc>
+    <loc>https://allinnone.cfd/tools/binary-to-decimal.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/bmi-calculator.html</loc>
+    <loc>https://allinnone.cfd/tools/bmi-calculator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/case-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/case-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/coin-flipper.html</loc>
+    <loc>https://allinnone.cfd/tools/coin-flipper.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/color-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/color-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/color-picker.html</loc>
+    <loc>https://allinnone.cfd/tools/color-picker.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/countdown-timer.html</loc>
+    <loc>https://allinnone.cfd/tools/countdown-timer.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/css-minify.html</loc>
+    <loc>https://allinnone.cfd/tools/css-minify.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/csv-to-json.html</loc>
+    <loc>https://allinnone.cfd/tools/csv-to-json.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/csv-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/csv-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/data-size-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/data-size-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/dice-roller.html</loc>
+    <loc>https://allinnone.cfd/tools/dice-roller.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/energy-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/energy-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/excel-to-csv.html</loc>
+    <loc>https://allinnone.cfd/tools/excel-to-csv.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/excel-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/excel-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/gradient-generator.html</loc>
+    <loc>https://allinnone.cfd/tools/gradient-generator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/hash-generator.html</loc>
+    <loc>https://allinnone.cfd/tools/hash-generator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/heic-to-jpg.html</loc>
+    <loc>https://allinnone.cfd/tools/heic-to-jpg.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/html-entities.html</loc>
+    <loc>https://allinnone.cfd/tools/html-entities.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/html-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/html-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/image-compress.html</loc>
+    <loc>https://allinnone.cfd/tools/image-compress.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/image-crop.html</loc>
+    <loc>https://allinnone.cfd/tools/image-crop.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/image-flip.html</loc>
+    <loc>https://allinnone.cfd/tools/image-flip.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/image-resize.html</loc>
+    <loc>https://allinnone.cfd/tools/image-resize.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/image-rotate.html</loc>
+    <loc>https://allinnone.cfd/tools/image-rotate.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/image-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/image-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/jpg-to-png.html</loc>
+    <loc>https://allinnone.cfd/tools/jpg-to-png.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/jpg-to-webp.html</loc>
+    <loc>https://allinnone.cfd/tools/jpg-to-webp.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/js-minify.html</loc>
+    <loc>https://allinnone.cfd/tools/js-minify.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/json-formatter.html</loc>
+    <loc>https://allinnone.cfd/tools/json-formatter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/json-minify.html</loc>
+    <loc>https://allinnone.cfd/tools/json-minify.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/json-to-csv.html</loc>
+    <loc>https://allinnone.cfd/tools/json-to-csv.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/json-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/json-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/jwt-decoder.html</loc>
+    <loc>https://allinnone.cfd/tools/jwt-decoder.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/length-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/length-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/lorem-generator.html</loc>
+    <loc>https://allinnone.cfd/tools/lorem-generator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/lorem-ipsum.html</loc>
+    <loc>https://allinnone.cfd/tools/lorem-ipsum.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/markdown-preview.html</loc>
+    <loc>https://allinnone.cfd/tools/markdown-preview.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/password-generator.html</loc>
+    <loc>https://allinnone.cfd/tools/password-generator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-compressor.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-compressor.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-crop.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-crop.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-delete-pages.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-delete-pages.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-extract-images.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-extract-images.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-merger.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-merger.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-page-numbers.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-page-numbers.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-password.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-password.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-rearrange.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-rearrange.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-rotate.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-rotate.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-splitter.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-splitter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-to-jpg.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-to-jpg.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pdf-watermark.html</loc>
+    <loc>https://allinnone.cfd/tools/pdf-watermark.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/percentage-calculator.html</loc>
+    <loc>https://allinnone.cfd/tools/percentage-calculator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/png-to-jpg.html</loc>
+    <loc>https://allinnone.cfd/tools/png-to-jpg.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/png-to-webp.html</loc>
+    <loc>https://allinnone.cfd/tools/png-to-webp.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/powerpoint-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/powerpoint-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/pressure-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/pressure-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/qr-generator.html</loc>
+    <loc>https://allinnone.cfd/tools/qr-generator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/random-number.html</loc>
+    <loc>https://allinnone.cfd/tools/random-number.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/regex-tester.html</loc>
+    <loc>https://allinnone.cfd/tools/regex-tester.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/remove-duplicates.html</loc>
+    <loc>https://allinnone.cfd/tools/remove-duplicates.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/sort-lines.html</loc>
+    <loc>https://allinnone.cfd/tools/sort-lines.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/speed-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/speed-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/stopwatch.html</loc>
+    <loc>https://allinnone.cfd/tools/stopwatch.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/subtitle-editor.html</loc>
+    <loc>https://allinnone.cfd/tools/subtitle-editor.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/temperature-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/temperature-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/text-diff.html</loc>
+    <loc>https://allinnone.cfd/tools/text-diff.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/text-reverser.html</loc>
+    <loc>https://allinnone.cfd/tools/text-reverser.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/text-to-speech.html</loc>
+    <loc>https://allinnone.cfd/tools/text-to-speech.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/time-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/time-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/timezone-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/timezone-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/unix-timestamp.html</loc>
+    <loc>https://allinnone.cfd/tools/unix-timestamp.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/url-decode.html</loc>
+    <loc>https://allinnone.cfd/tools/url-decode.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/url-encode.html</loc>
+    <loc>https://allinnone.cfd/tools/url-encode.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/uuid-generator.html</loc>
+    <loc>https://allinnone.cfd/tools/uuid-generator.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-format-detect.html</loc>
+    <loc>https://allinnone.cfd/tools/video-format-detect.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-histogram.html</loc>
+    <loc>https://allinnone.cfd/tools/video-histogram.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-metadata-viewer.html</loc>
+    <loc>https://allinnone.cfd/tools/video-metadata-viewer.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-overlay-text.html</loc>
+    <loc>https://allinnone.cfd/tools/video-overlay-text.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-screenshot.html</loc>
+    <loc>https://allinnone.cfd/tools/video-screenshot.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-subtitle-convert.html</loc>
+    <loc>https://allinnone.cfd/tools/video-subtitle-convert.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-thumbnail.html</loc>
+    <loc>https://allinnone.cfd/tools/video-thumbnail.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/video-watermark-add.html</loc>
+    <loc>https://allinnone.cfd/tools/video-watermark-add.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/volume-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/volume-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/webp-to-jpg.html</loc>
+    <loc>https://allinnone.cfd/tools/webp-to-jpg.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/webp-to-png.html</loc>
+    <loc>https://allinnone.cfd/tools/webp-to-png.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/weight-converter.html</loc>
+    <loc>https://allinnone.cfd/tools/weight-converter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/word-counter.html</loc>
+    <loc>https://allinnone.cfd/tools/word-counter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/word-counter-doc.html</loc>
+    <loc>https://allinnone.cfd/tools/word-counter-doc.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/word-to-pdf.html</loc>
+    <loc>https://allinnone.cfd/tools/word-to-pdf.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/xml-formatter.html</loc>
+    <loc>https://allinnone.cfd/tools/xml-formatter.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://example.com/tools/xor-rot13-hex.html</loc>
+    <loc>https://allinnone.cfd/tools/xor-rot13-hex.html</loc>
     <lastmod>2026-04-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
