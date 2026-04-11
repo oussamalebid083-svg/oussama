@@ -174,15 +174,15 @@
 
   function updateToolSeo(tool, categoryId) {
     const name = String(tool?.name || tool?.id || 'Tool').trim();
-    const description = String(tool?.description || `Use ${name} on Tool Atlas.`).trim();
-    const title = `${name} - Tool Atlas`;
+    const description = String(tool?.description || `Use ${name} on allinnone.`).trim();
+    const title = `${name} - allinnone`;
     const category = String(categoryId || '').trim();
     const keywords = [
       name,
       String(tool?.id || '').replace(/-/g, ' '),
       String(tool?.type || ''),
       category,
-      'Tool Atlas',
+      'allinnone',
       'online tool',
       'free tool'
     ]
@@ -219,3 +219,5 @@
     return div.innerHTML;
   }
 })();
+
+

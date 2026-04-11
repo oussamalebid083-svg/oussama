@@ -1302,9 +1302,9 @@
       return;
     }
 
-    const subject = `Tool Atlas suggestion: ${toolName}`;
+    const subject = `allinnone suggestion: ${toolName}`;
     const lines = [
-      'Hello Tool Atlas Support,',
+      'Hello allinnone Support,',
       '',
       'I would like to suggest this tool:',
       `Tool name: ${toolName}`,
@@ -1316,7 +1316,7 @@
       lines.push(`Contact: ${contact}`);
     }
 
-    lines.push('', 'Sent from Tool Atlas suggestion form.');
+    lines.push('', 'Sent from allinnone suggestion form.');
 
     const body = lines.join('\n');
     const mailtoUrl = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
@@ -1374,3 +1374,5 @@
     }
   }
 })();
+
+
