@@ -212,74 +212,6 @@
       </article>
     </section>
 
-    <section id="suggest" class="section suggest-section" aria-label="Suggest a new tool">
-      <div class="suggest-shell glass-card">
-        <div class="suggest-copy">
-          <div class="eyebrow">Build with the community</div>
-          <h2>Suggest a tool you want next</h2>
-          <p>
-            This works on a static website: suggestions are stored in your browser and can be exported as a JSON file for manual review.
-          </p>
-          <div class="suggest-meta" id="suggestMeta">No suggestions saved yet.</div>
-        </div>
-
-        <form id="toolSuggestForm" class="suggest-form" autocomplete="on">
-          <label>
-            Tool name
-            <input id="suggestToolName" name="toolName" type="text" placeholder="Example: PDF to Word" required>
-          </label>
-
-          <label class="select-field modern-select" id="suggestCategoryField">
-            Category
-            <div class="select-control">
-              <select id="suggestCategory" name="category" required class="select-native" tabindex="-1" aria-hidden="true">
-              <option value="">Select category</option>
-              <option>PDF &amp; Document</option>
-              <option>Image &amp; Graphics</option>
-              <option>Video &amp; Animation</option>
-              <option>Audio &amp; Voice</option>
-              <option>Text &amp; Writing</option>
-              <option>Developer Tools</option>
-              <option>SEO &amp; Domain</option>
-              <option>Finance</option>
-              <option>Math</option>
-              <option>Health &amp; Fitness</option>
-              <option>Random &amp; Misc</option>
-              <option>Other / Not sure</option>
-              </select>
-              <button type="button" class="select-trigger" id="suggestCategoryTrigger" aria-haspopup="listbox" aria-expanded="false">
-                <span id="suggestCategoryLabel">Select category</span>
-              </button>
-              <div class="select-panel hidden" id="suggestCategoryPanel" role="listbox" aria-label="Suggestion categories"></div>
-            </div>
-          </label>
-
-          <label>
-            What should it do?
-            <textarea id="suggestDescription" name="description" rows="3" placeholder="Short feature description" required></textarea>
-          </label>
-
-          <label>
-            Contact (optional)
-            <input id="suggestContact" name="contact" type="text" placeholder="Email or username">
-          </label>
-
-          <div class="suggest-actions">
-            <button class="button primary" type="submit">Save suggestion</button>
-            <button class="button ghost" type="button" id="emailSuggestionsBtn">Send by Email</button>
-            <button class="button ghost" type="button" id="downloadSuggestionsBtn">Download JSON file</button>
-          </div>
-          <div class="suggest-status">Support email: all.inn.one.support@gmail.com</div>
-          <div id="suggestStatus" class="suggest-status" role="status" aria-live="polite"></div>
-        </form>
-      </div>
-
-      <div class="suggest-recent glass-card">
-        <div class="panel-label">Recent suggestions</div>
-        <div id="suggestList" class="suggest-list"></div>
-      </div>
-    </section>
-
     <section id="categories" class="section section-tight">
       <div class="section-heading">
         <div>
@@ -470,41 +402,6 @@
           <span>Units</span>
           <span>Utilities</span>
           <span>Documents</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="support" class="section support-section" aria-label="Support allinnone">
-      <div class="support-card glass-card">
-        <div class="support-copy">
-          <div class="eyebrow">Community support</div>
-          <h2>Help fund the next <span class="support-highlight">$1200</span> milestone</h2>
-          <p>
-            Donations go directly toward self-hosting costs, domain and uptime stability, and shipping more practical tools faster.
-          </p>
-          <ul class="support-list" aria-label="What funding supports">
-            <li>Stable self-hosting and bandwidth</li>
-            <li>More converters, editors, and utility tools</li>
-            <li>Faster fixes, maintenance, and feature delivery</li>
-          </ul>
-        </div>
-
-        <div class="support-actions">
-          <div class="donation-goal" data-donation-goal="1200" data-donation-raised="0">
-            <div class="donation-bar" role="progressbar" aria-label="Donation progress" aria-valuemin="0" aria-valuemax="1200" aria-valuenow="0">
-              <span class="donation-fill"></span>
-            </div>
-            <div class="donation-goal-meta">
-              <span class="donation-raised-label">Raised <strong class="donation-raised-amount">$0</strong></span>
-              <span class="donation-target-label">Goal <strong>$1200</strong></span>
-            </div>
-          </div>
-
-          <div class="support-button-row">
-              <a class="button primary" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=wailsba477@gmail.com&amp;currency_code=USD&amp;item_name=Support" target="_blank" rel="noopener noreferrer">Support via PayPal</a>
-              <a class="button ghost" href="https://ko-fi.com/J3J21V3DR2" target="_blank" rel="noopener noreferrer">Support on Ko-fi</a>
-          </div>
-            <p class="support-note">Every contribution helps keep this project online and growing.</p>
         </div>
       </div>
     </section>
